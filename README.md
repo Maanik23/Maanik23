@@ -3,7 +3,7 @@
 # Hi, I'm Maanik Garg
 ### AI/ML Engineer | Data Scientist
 
-I build **production AI systems** — agentic pipelines, hybrid retrieval engines, and full-stack platforms. My focus is on what matters after the demo: latency, reliability, monitoring, and measurable impact.
+I build **production AI systems** agentic pipelines, hybrid retrieval engines, and full-stack platforms. My focus is on what matters after the demo: latency, reliability, monitoring, and measurable impact.
 
 [LinkedIn](https://www.linkedin.com/in/maanik-garg) · [Email](mailto:maanik.p.garg@gmail.com)
 
