@@ -4,15 +4,12 @@
 
 **AI/ML Engineer** · Frankfurt am Main, Germany
 
-I build production AI systems — agentic pipelines, hybrid retrieval engines, and full-stack platforms.
-My focus is on what matters after the demo: latency, reliability, monitoring, and measurable cost reduction.
+I build production AI systems: agentic pipelines, hybrid retrieval engines, and full-stack platforms.
+What I care about most is what happens after the demo. Latency, reliability, monitoring, and measurable cost reduction.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-maanik--garg-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maanik-garg)
 [![Email](https://img.shields.io/badge/Email-maanik.p.garg-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:maanik.p.garg@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-maanik23.github.io-000?style=flat&logo=github&logoColor=white)](https://maanik23.github.io)
-
-<img src="https://github-readme-stats.vercel.app/api?username=Maanik23&show_icons=true&theme=default&hide_border=true&count_private=true&hide_title=true" width="420" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Maanik23&hide_border=true&date_format=j%20M%5B%20Y%5D" width="420" />
 
 </div>
 
@@ -47,9 +44,10 @@ Hybrid retrieval combining **PGVector** dense search with **BM25** sparse search
 
 | Repository | Contribution | PR |
 |---|---|---|
-| **[Graphiti](https://github.com/getzep/graphiti)** (24K+ stars) | Bug fix: CLI `--host`/`--port` flags were silently ignored | [#1376](https://github.com/getzep/graphiti/pull/1376) |
-| **[Google ADK-Python](https://github.com/google/adk-python)** (18K+ stars) | Bug fix: text artifacts lost `.text` attribute after GCS round-trip | [#5155](https://github.com/google/adk-python/pull/5155) |
-| **[LangGraph](https://github.com/langchain-ai/langgraph)** (28K+ stars) | CI: unified codespell enforcement across the monorepo | [#7405](https://github.com/langchain-ai/langgraph/pull/7405) |
+| **[Graphiti](https://github.com/getzep/graphiti)** · 24K+ stars | Bug fix: CLI `--host`/`--port` flags silently ignored | [#1376](https://github.com/getzep/graphiti/pull/1376) |
+| **[Google ADK-Python](https://github.com/google/adk-python)** · 18K+ stars | Bug fix: text artifacts lost `.text` after GCS round-trip | [#5155](https://github.com/google/adk-python/pull/5155) |
+| **[Anthropic Courses](https://github.com/anthropics/courses)** · 20K+ stars | Fix: regex syntax error in lesson grading | [#149](https://github.com/anthropics/courses/pull/149) |
+| **[LangGraph](https://github.com/langchain-ai/langgraph)** · 28K+ stars | CI: unified codespell enforcement across monorepo | [#7405](https://github.com/langchain-ai/langgraph/pull/7405) |
 
 ---
 
