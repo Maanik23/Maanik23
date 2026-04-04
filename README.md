@@ -58,28 +58,63 @@ Hybrid retrieval combining **PGVector** dense search with **BM25** sparse search
 ![LangChain](https://img.shields.io/badge/LangChain-Framework-green)
 ![CrewAI](https://img.shields.io/badge/CrewAI-Multi_Agent-orange)
 ![RAG](https://img.shields.io/badge/RAG-Retrieval-yellow)
+![AI Agents](https://img.shields.io/badge/AI_Agents-Agentic_Pipelines-blueviolet)
+![LLMs](https://img.shields.io/badge/LLMs-Large_Language_Models-9cf)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-Design-lightgrey)
+![Guardrails](https://img.shields.io/badge/Guardrails-Safety-red)
+![Semantic Caching](https://img.shields.io/badge/Semantic_Caching-Embeddings-ff69b4)
+![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-Dense_%2B_Sparse-teal)
+![NLP](https://img.shields.io/badge/NLP-Text_Processing-yellowgreen)
 ![Gemini](https://img.shields.io/badge/Gemini-API-4285F4?logo=google&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-API-cc785c)
+![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?logo=openai&logoColor=white)
 
 **ML & Data**&ensp;
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-Pipeline-grey)
 
-**Full Stack**&ensp;
+**Languages & Full Stack**&ensp;
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat&logo=html5&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat&logoColor=black)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
 
 **Databases**&ensp;
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![PGVector](https://img.shields.io/badge/PGVector-336791?style=flat)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase_DB-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![Vector DBs](https://img.shields.io/badge/Vector_DBs-Embeddings-purple)
 
-**DevOps**&ensp;
+**DevOps & Cloud**&ensp;
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-Automation-2088FF)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-web-services&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=google-cloud&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat&logo=google-cloud&logoColor=white)
+![MLOps](https://img.shields.io/badge/MLOps-Drift_Detection-orange)
+![N8n](https://img.shields.io/badge/N8n-Workflow_Automation-EA4B71?style=flat)
+
+**Tools**&ensp;
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![Agile/Scrum](https://img.shields.io/badge/Agile-Scrum-009688)
+![Google Sheets API](https://img.shields.io/badge/Google_Sheets-API-34A853?logo=google-sheets&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat&logo=jupyter&logoColor=white)
