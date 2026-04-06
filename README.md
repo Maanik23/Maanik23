@@ -42,7 +42,7 @@ Hybrid retrieval combining **PGVector** dense search with **BM25** sparse search
 
 ### Freelance
 
-Currently taking on freelance AI and software engineering projects alongside my full-time role. Recent client work includes email workflow automation and workplace process optimization using OpenAI and custom AI agents. 12+ client projects completed across AI automation, agentic systems, and full-stack development.
+Also taking on freelance AI and software engineering projects. Recently delivered an email and workplace automation system using OpenAI and custom AI agents for a client.
 
 ### Open Source Contributions
 
