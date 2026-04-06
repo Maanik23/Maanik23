@@ -2,10 +2,10 @@
 
 # Maanik Garg
 
-**AI/ML Engineer** · Frankfurt am Main, Germany
+**AI/ML Engineer · Freelance AI Consultant** · Frankfurt am Main, Germany
 
 I build production AI systems: agentic pipelines, hybrid retrieval engines, and full-stack platforms.
-What I care about most is what happens after the demo. Latency, reliability, monitoring, and measurable cost reduction.
+Also available for freelance projects in AI automation, workflow optimization, and software engineering.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-maanik--garg-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maanik-garg)
 [![Email](https://img.shields.io/badge/Email-maanik.p.garg-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:maanik.p.garg@gmail.com)
@@ -39,6 +39,10 @@ Hybrid retrieval combining **PGVector** dense search with **BM25** sparse search
 </td>
 </tr>
 </table>
+
+### Freelance
+
+Currently taking on freelance AI and software engineering projects alongside my full-time role. Recent client work includes email workflow automation and workplace process optimization using OpenAI and custom AI agents. 12+ client projects completed across AI automation, agentic systems, and full-stack development.
 
 ### Open Source Contributions
 
