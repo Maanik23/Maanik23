@@ -11,11 +11,11 @@ I take LLM agents, RAG systems and self-hosted models to production, and I keep 
 
 ### Work
 
-| | |
-|---|---|
-| **WONGDOODY**, an Infosys company<br>AI Engineer, since 2026 | I own the core AI agent of an enterprise image and video platform, build the chat that sends each request to the right agent, and run LLM inference on the in-house AI server. |
-| **WAMOCON**<br>AI/ML Engineer, 2024 to 2026 | I built a RAG assistant for support, multi-agent content pipelines, and a private GPU cluster that serves fine-tuned open-source models. |
-| **[PawVerse](https://pawversepet.com)**<br>Co-founder and CTO | I lead the technology of an AI-supported veterinary platform that is live in India. |
+<table>
+  <tr><td width="32%"><b>WONGDOODY</b>, an Infosys company<br>AI Engineer, since 2026</td><td>I own the core AI agent of an enterprise image and video platform, build the chat that sends each request to the right agent, and run LLM inference on the in-house AI server.</td></tr>
+  <tr><td width="32%"><b>WAMOCON</b><br>AI/ML Engineer, 2024 to 2026</td><td>I built a RAG assistant for support, multi-agent content pipelines, and a private GPU cluster that serves fine-tuned open-source models.</td></tr>
+  <tr><td width="32%"><b><a href="https://pawversepet.com">PawVerse</a></b><br>Co-founder and CTO</td><td>I lead the technology of an AI-supported veterinary platform that is live in India.</td></tr>
+</table>
 
 ### Results
 
@@ -40,10 +40,10 @@ Open and past contributions: [all my public pull requests](https://github.com/se
 
 ### Toolbox
 
-| | |
-|---|---|
-| **Agents** | Google ADK, LangGraph, LangChain, CrewAI, Model Context Protocol, n8n |
-| **Retrieval** | PGVector, BM25, Weaviate, knowledge graphs, fine-tuned embeddings |
-| **Models** | vLLM, PyTorch, Hugging Face, LoRA and QLoRA, NVIDIA DGX Spark |
-| **Evaluation and operations** | LLM-as-a-judge, DeepEval, Ragas, Datadog, Grafana, GitHub Actions |
-| **Engineering** | Python, TypeScript, FastAPI, Next.js, PostgreSQL, Redis, Docker, Google Cloud |
+<table>
+  <tr><td width="32%"><b>Agents</b></td><td>Google ADK, LangGraph, LangChain, CrewAI, Model Context Protocol, n8n</td></tr>
+  <tr><td width="32%"><b>Retrieval</b></td><td>PGVector, BM25, Weaviate, knowledge graphs, fine-tuned embeddings</td></tr>
+  <tr><td width="32%"><b>Models</b></td><td>vLLM, PyTorch, Hugging Face, LoRA and QLoRA, NVIDIA DGX Spark</td></tr>
+  <tr><td width="32%"><b>Evaluation and operations</b></td><td>LLM-as-a-judge, DeepEval, Ragas, Datadog, Grafana, GitHub Actions</td></tr>
+  <tr><td width="32%"><b>Engineering</b></td><td>Python, TypeScript, FastAPI, Next.js, PostgreSQL, Redis, Docker, Google Cloud</td></tr>
+</table>
