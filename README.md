@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/hero-light.svg" alt="Maanik Garg, Senior AI/ML Engineer. Animation: a request runs through router, search, tools, memory and model. The evaluation gate rejects the first answer, the second one passes and goes to production.">
 </picture>
 
-I take LLM agents, RAG systems and self-hosted models to production, and I keep them reliable once real people use them. Most of my work is what comes after the demo: evaluation, guardrails, observability and cost.
+Most of my work is what comes after the demo: evaluation, guardrails, observability and cost, so AI systems stay reliable once real people use them. 5+ years in machine learning and software engineering, 2+ of them with LLMs, and an M.Sc. in Data Science. Based in Berlin.
 
 **[Portfolio](https://maanik23.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/maanik-garg)** &nbsp;·&nbsp; **[Email](mailto:maanik.p.garg@gmail.com)**
 
@@ -13,15 +13,9 @@ I take LLM agents, RAG systems and self-hosted models to production, and I keep 
 
 <table>
   <tr><td width="32%"><b>WONGDOODY</b>, an Infosys company<br>AI Engineer, since 2026</td><td>I own the core AI agent of an enterprise image and video platform, build the chat that sends each request to the right agent, and run LLM inference on the in-house AI server.</td></tr>
-  <tr><td width="32%"><b>WAMOCON</b><br>AI/ML Engineer, 2024 to 2026</td><td>I built a RAG assistant for support, multi-agent content pipelines, and a private GPU cluster that serves fine-tuned open-source models.</td></tr>
-  <tr><td width="32%"><b><a href="https://pawversepet.com">PawVerse</a></b><br>Co-founder and CTO</td><td>I lead the technology of an AI-supported veterinary platform that is live in India.</td></tr>
+  <tr><td width="32%"><b>WAMOCON</b><br>AI/ML Engineer, 2024 to 2026</td><td>I built a RAG assistant that resolves <b>90%+</b> of routine support tickets, agent pipelines that cut strategy planning time by <b>70%</b> and tripled content output with human sign-off, and a private GPU cluster that serves fine-tuned open-source models.</td></tr>
+  <tr><td width="32%"><b><a href="https://pawversepet.com">PawVerse</a></b><br>Co-founder and CTO</td><td>In my free time I lead the technology of an AI-supported veterinary platform that is live in India. Its skin diagnosis model reaches <b>91.0%</b> balanced accuracy on a leakage-free test set.</td></tr>
 </table>
-
-### Results
-
-| 90%+ | 70% | 3x | 91.0% |
-|:---:|:---:|:---:|:---:|
-| of routine support tickets resolved by the RAG assistant | less time spent on strategy planning with agent pipelines | more content output, with human sign-off | balanced accuracy of a vision model for veterinary skin diagnosis |
 
 ### Open source projects
 
@@ -35,8 +29,6 @@ I take LLM agents, RAG systems and self-hosted models to production, and I keep 
 | **[Graphiti](https://github.com/getzep/graphiti)**, knowledge graphs for agents | FalkorDB search broke on backticks and empty queries | [#1475](https://github.com/getzep/graphiti/pull/1475) |
 | **[Graphiti](https://github.com/getzep/graphiti)**, knowledge graphs for agents | The server ignored its host and port settings | [#1376](https://github.com/getzep/graphiti/pull/1376) |
 | **[Weaviate Python client](https://github.com/weaviate/weaviate-python-client)** | Empty time filters now give a clear error | [#2004](https://github.com/weaviate/weaviate-python-client/pull/2004) |
-
-Open and past contributions: [all my public pull requests](https://github.com/search?q=author%3AMaanik23+is%3Apr+is%3Apublic+-user%3AMaanik23&type=pullrequests).
 
 ### Toolbox
 
