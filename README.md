@@ -30,6 +30,15 @@ Most of my work is what comes after the demo: evaluation, guardrails, observabil
 | **[Graphiti](https://github.com/getzep/graphiti)**, knowledge graphs for agents | The server ignored its host and port settings | [#1376](https://github.com/getzep/graphiti/pull/1376) |
 | **[Weaviate Python client](https://github.com/weaviate/weaviate-python-client)** | Empty time filters now give a clear error | [#2004](https://github.com/weaviate/weaviate-python-client/pull/2004) |
 
+### 2026 on GitHub
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/year-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/year-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/year-dark.svg">
+  <img src="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/year-light.svg" alt="2,374 contributions in 2026, drawn as a skyline with one block per day. Most of the blocks stand between July and December.">
+</picture>
+
 ### Toolbox
 
 <table>
