@@ -36,7 +36,7 @@ Most of my work is what comes after the demo: evaluation, guardrails, observabil
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/year-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/year-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/year-dark.svg">
-  <img src="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/year-light.svg" alt="2,374 contributions in 2026, drawn as a skyline with one block per day. Most of the blocks stand between July and December.">
+  <img src="https://raw.githubusercontent.com/Maanik23/Maanik23/main/assets/year-light.svg" alt="2,375 contributions in 2026, drawn as a skyline with one block per day. Most of the blocks stand between July and December.">
 </picture>
 
 ### Toolbox
